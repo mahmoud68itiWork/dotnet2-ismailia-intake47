@@ -6,3 +6,4 @@ let arr = [1, 2, 6, 7];
 let obj ={name:'ahmed'};
 console.log(obj.name);
 console.log(arr.length);
+console.log(arr);
