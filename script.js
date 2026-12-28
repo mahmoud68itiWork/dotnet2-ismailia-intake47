@@ -13,3 +13,4 @@ console.log('new update in remote repo in line 12 inside script.js 👋👋👋�
 
 let newUpdate = 'local repo update'
 confirm('are you male?')
+prompt('enter your name');
