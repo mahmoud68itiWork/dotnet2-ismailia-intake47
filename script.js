@@ -1,3 +1,5 @@
 console.log("hello");
 
 let sum = (a, b)=>a + b
+
+let arr = [1, 2, 6, 7]
