@@ -8,3 +8,4 @@ console.log(obj.name);
 console.log(arr.length);
 console.log(arr);
 documnet.write('hi')
+const update = 'udpate form local'
