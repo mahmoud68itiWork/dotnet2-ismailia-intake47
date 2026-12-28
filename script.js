@@ -9,4 +9,6 @@ console.log(arr.length);
 console.log(arr);
 documnet.write('hi')
 const update = 'omar make an update'
+console.log('new update in remote repo in line 12 inside script.js 👋👋👋👋')
+
 let newUpdate = 'local repo update'
